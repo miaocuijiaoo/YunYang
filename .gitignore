@@ -1,0 +1,6 @@
+*.apk
+!.gitignore
+!release/*.apk
+src/
+tools/
+build/

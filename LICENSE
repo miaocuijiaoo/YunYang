@@ -1,0 +1,17 @@
+本仓库仅分发第三方应用的编译产物（APK），不含其源代码。
+
+应用「云漾」(com.zuyqa.launchermodule) 由 zuyqa 开发，版权归原作者所有。
+
+该应用依赖的第三方组件及其许可证：
+
+- KernelSU — GNU GPL-3.0, Copyright KernelSU contributors
+- FlClash — GNU GPL-3.0
+- libxposed API / service / interface 102.0.0 — Apache License 2.0
+- COUI-Kit (io.github.itoseo:coui / coui-material3) — Mozilla Public License 2.0
+  部分阴影几何代码源自 Skia, BSD-3-Clause, https://github.com/ItosEO/COUI-Kit
+- Google Material Symbols Rounded — Apache License 2.0, Copyright Google LLC
+- AndroidX 系列 — Apache License 2.0
+
+完整清单见 APK 内 assets/OPEN_SOURCE_LICENSES.txt。
+
+本仓库不重新授权上述任何组件。下载使用即表示你同意遵守相应的许可证条款。
